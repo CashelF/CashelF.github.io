@@ -52,6 +52,15 @@ export const projects = [
     link: "https://cashel.dev/emberleaf/",
     hosted: true,
   },
+  {
+    title: "Lipreader",
+    category: "Computer vision · In your browser",
+    description:
+      "Reads lips from your camera or a video, with no sound. The model runs in your browser, so nothing leaves your device. A research model: it gets about a third of the words wrong.",
+    thumbnail: "./LipreaderDemo.png",
+    link: "https://cashel.dev/lipreader/",
+    hosted: true,
+  },
 ];
 
 export const archiveProjects = [
