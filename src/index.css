@@ -330,6 +330,9 @@ textarea {
 .project-image--5 img {
   object-position: center 42%;
 }
+.project-image--6 img {
+  object-fit: contain;
+}
 .project:last-child:nth-child(odd) {
   grid-column: 1 / -1;
 }
