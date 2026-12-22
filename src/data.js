@@ -61,6 +61,15 @@ export const projects = [
     link: "https://cashel.dev/lipreader/",
     hosted: true,
   },
+  {
+    title: "Overwound",
+    category: "Multiplayer game · WebGL",
+    description:
+      "Race wind-up toys over gears, pistons and music boxes with whoever else is there. The first to ring the bell takes the round, and there are 100,000 courses. No sign-up, on phones and laptops.",
+    thumbnail: "./OverwoundDemo.jpg",
+    link: "https://cashel.dev/overwound/",
+    hosted: true,
+  },
 ];
 
 export const archiveProjects = [
