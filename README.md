@@ -94,18 +94,20 @@ REACT_APP_MARVIN_URL=http://127.0.0.1:7861 npm start
 `REACT_APP_MARVIN_URL` is a build-time override; it defaults to the public Hugging
 Face Space. Never put a Hugging Face write token in a frontend environment variable.
 
-## Starfall and Emberleaf
+## Starfall, Emberleaf and Overwound
 
-Two project cards link to small multiplayer games, https://cashel.dev/starfall/ and
-https://cashel.dev/emberleaf/. Their code is not in this repository: it lives in
-[CashelF/starfall](https://github.com/CashelF/starfall) and
-[CashelF/emberleaf](https://github.com/CashelF/emberleaf), and each is published by
+Three project cards link to small multiplayer games, https://cashel.dev/starfall/,
+https://cashel.dev/emberleaf/ and https://cashel.dev/overwound/. Their code is not in
+this repository: it lives in [CashelF/starfall](https://github.com/CashelF/starfall),
+[CashelF/emberleaf](https://github.com/CashelF/emberleaf) and
+[CashelF/overwound](https://github.com/CashelF/overwound), and each is published by
 its own repository's GitHub Pages, which GitHub serves under this site's domain.
-Only the cards' thumbnails, `public/StarfallDemo.jpg` and `public/EmberleafDemo.jpg`,
-are kept here. Emberleaf's sharing card also points at its thumbnail.
+Only the cards' thumbnails, `public/StarfallDemo.jpg`, `public/EmberleafDemo.jpg` and
+`public/OverwoundDemo.jpg`, are kept here. Emberleaf's and Overwound's sharing cards
+also point at their thumbnails.
 
-Do not add a `public/starfall/` or `public/emberleaf/` folder to this site, or it
-would take the place of the game at that address.
+Do not add a `public/starfall/`, `public/emberleaf/` or `public/overwound/` folder to
+this site, or it would take the place of the game at that address.
 
 ## Content
 

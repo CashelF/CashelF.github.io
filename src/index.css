@@ -333,6 +333,13 @@ textarea {
 .project-image--6 img {
   object-fit: contain;
 }
+.project-image--7 {
+  background: #93aab3;
+  padding: 0;
+}
+.project-image--7 img {
+  object-position: center 30%;
+}
 .project:last-child:nth-child(odd) {
   grid-column: 1 / -1;
 }
@@ -587,7 +594,8 @@ textarea {
   }
   .project-image--2,
   .project-image--4,
-  .project-image--5 {
+  .project-image--5,
+  .project-image--7 {
     padding: 0;
   }
   .project:last-child:nth-child(odd) .project-image {
@@ -684,7 +692,8 @@ textarea {
   }
   .project-image--2,
   .project-image--4,
-  .project-image--5 {
+  .project-image--5,
+  .project-image--7 {
     padding: 0;
   }
   .project:last-child:nth-child(odd) .project-image {
